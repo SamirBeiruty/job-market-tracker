@@ -13,13 +13,13 @@ reporting end to end.
 ## Dashboard
 
 <!-- dashboard:start -->
-*Last updated: 2026-12-10 03:56 UTC*
+*Last updated: 2026-12-11 06:23 UTC*
 
 | | |
 |---|---|
-| Postings tracked | 1,164 |
-| Companies | 663 |
-| New since last run | 52 |
+| Postings tracked | 1,193 |
+| Companies | 673 |
+| New since last run | 29 |
 | Data/ML-related share | 16% |
 
 ![Postings per week](reports/figures/postings_per_week.png)
